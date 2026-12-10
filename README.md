@@ -8,4 +8,4 @@ What the README will cover
 - 🏬 Product, store and time-based comparisons
 - 💡 Why visualization matters for business decisions
 - 📈 Skills and learning outcomes
-The README is designed with large headings, short paragraphs, tables and a few emojis. It focuses on data visualization rather than lengthy technical explanations.
+  
