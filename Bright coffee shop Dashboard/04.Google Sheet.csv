@@ -1,0 +1,35 @@
+,,,,,,,,,,,
+,COFFEE SHOP PERFORMANCE DASHBOARD,,,,,,,,,,
+,Executive Summary & Revenue Analytics • H1 2023 (January – June 2023),,,,,,,,,,
+,TOTAL REVENUE,,TOTAL ITEMS SOLD,,,,TOTAL TRANSACTIONS,,AVG TRANSACTION VALUE,,
+,"$712,826.00",,"149,116",,,,"116,299",,$6.13,,
+,,,,,,,,,,,
+,REVENUE & VOLUME BY PRODUCT CATEGORY,,,,,,STORE LOCATION PERFORMANCE,,,,
+,Product Category,Total Revenue,Items Sold,Avg Price / Item,% of Revenue,,Store Location,Total Revenue,Items Sold,Avg Transaction,% of Revenue
+,Coffee,"$273,076.00","58,416",$4.67,38.3%,,Hell's Kitchen,"$241,244.00","50,735",$6.11,33.8%
+,Tea,"$200,431.00","45,449",$4.41,28.1%,,Astoria,"$236,958.00","50,599",$6.08,33.2%
+,Bakery,"$85,677.00","22,796",$3.76,12.0%,,Lower Manhattan,"$234,624.00","47,782",$6.20,32.9%
+,Drinking Chocolate,"$74,799.00","11,468",$6.52,10.5%,,Total,"$712,826.00","149,116",$6.13,100.0%
+,Coffee beans,"$40,190.00","1,753",$22.93,5.6%,,,,,,
+,Loose Tea,"$11,298.00","1,210",$9.34,1.6%,,CATEGORY REVENUE BY STORE LOCATION (CROSS-TAB),,,,
+,Flavours,"$9,343.00","6,790",$1.38,1.3%,,Product Category,Astoria,Hell's Kitchen,Lower Manhattan,Grand Total
+,Branded,"$13,607.00",747,$18.22,1.9%,,Coffee,"$90,890.00","$92,261.00","$89,925.00","$273,076.00"
+,Packaged Chocolate,"$4,405.00",487,$9.05,0.6%,,Tea,"$69,225.00","$66,023.00","$65,183.00","$200,431.00"
+,Total,"$712,826.00","149,116",$4.78,100.0%,,Bakery,"$27,702.00","$28,496.00","$29,479.00","$85,677.00"
+,,,,,,,Drinking Chocolate,"$27,168.00","$24,430.00","$23,201.00","$74,799.00"
+,,,,,,,Coffee beans,"$10,250.00","$18,677.00","$11,263.00","$40,190.00"
+,,,,,,,Loose Tea,"$3,221.00","$4,502.00","$3,575.00","$11,298.00"
+,,,,,,,Flavours,"$1,956.00","$3,224.00","$4,163.00","$9,343.00"
+,,,,,,,Branded,"$5,457.00","$1,942.00","$6,208.00","$13,607.00"
+,,,,,,,Packaged Chocolate,"$1,089.00","$1,689.00","$1,627.00","$4,405.00"
+,,,,,,,Total,"$236,958.00","$241,244.00","$234,624.00","$712,826.00"
+,,,,,,,,,,,
+,,,,,,,MONTHLY REVENUE & VOLUME TREND (H1 2023),,,,
+,,,,,,,Month,Total Revenue,Items Sold,Avg Daily Rev,% of H1 Rev
+,,,,,,,Jan,"$83,484.00","17,314","$2,693.03",11.7%
+,,,,,,,Feb,"$77,777.00","16,359","$2,777.75",10.9%
+,,,,,,,Mar,"$100,948.00","21,229","$3,256.39",14.2%
+,,,,,,,Apr,"$121,359.00","25,335","$4,045.30",17.0%
+,,,,,,,May,"$159,742.00","33,527","$5,152.97",22.4%
+,,,,,,,Jun,"$169,516.00","35,352","$5,650.53",23.8%
+,,,,,,,H1 Total,"$712,826.00","149,116","$3,938.27",100.0%
